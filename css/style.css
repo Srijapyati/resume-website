@@ -100,14 +100,17 @@ input,textarea {
 }
 
 #menuToggle {
-  display: none;
+  display: none !important;
 }
 
 .hero img {
   display: block;
-  margin: 20px auto 0;
-  width: 175px;
-  height: 175px;
-  object-fit: cover;
-  border-radius: 50%;
+  position: static !important;
+  margin: 25px auto 0 !important;
+  transform: none !important;
+  clear: both;
+}
+
+.hero .btn {
+  margin-bottom: 10px;
 }
