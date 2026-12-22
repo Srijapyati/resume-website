@@ -1,286 +1,92 @@
-/* ==========================================================================
-   Personal Resume & Bio-data Website — Interactive Script (jQuery + ES6)
-   Features:
-   - Responsive hamburger menu
-   - Dark / light mode toggle (saved in localStorage)
-   - Smooth scrolling for in-page anchor links
-   - Animated skill progress bars (triggered on scroll)
-   - Fade-in reveal on scroll
-   - Contact form validation (front-end only)
-   - Print / Download PDF trigger
-   - Dynamic footer year & active navigation state
-   ========================================================================== */
 
 $(function () {
-  const THEME_STORAGE_KEY = "portfolio-theme";
-  const $html = $("html");
-  const $body = $("body");
+  const $html = $("html"), $menu = $("#navMenu"), $toggle = $("#menuToggle");
 
-  /* ---------- 1. Dark / Light Mode Toggle ---------- */
-  function applyTheme(theme) {
-    $html.attr("data-theme", theme);
-    const isDark = theme === "dark";
-    $("#themeToggle").attr({
-      "aria-pressed": String(isDark),
-      "aria-label": isDark ? "Switch to light mode" : "Switch to dark mode",
-      title: isDark ? "Switch to light mode" : "Switch to dark mode",
-    });
+  // Dark / Light Mode
+  function theme(t) {
+    $html.attr("data-theme", t);
+    $("#themeToggle").attr("aria-pressed", t === "dark");
   }
+  theme(localStorage.getItem("portfolio-theme") ||
+    (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
 
-  const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
-  if (savedTheme === "dark" || savedTheme === "light") {
-    applyTheme(savedTheme);
-  } else if (
-    window.matchMedia &&
-    window.matchMedia("(prefers-color-scheme: dark)").matches
-  ) {
-    applyTheme("dark");
-  } else {
-    applyTheme("light");
-  }
-
-  $("#themeToggle").on("click", function () {
-    const nextTheme = $html.attr("data-theme") === "dark" ? "light" : "dark";
-    applyTheme(nextTheme);
-    localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+  $("#themeToggle").click(function () {
+    let t = $html.attr("data-theme") === "dark" ? "light" : "dark";
+    theme(t); localStorage.setItem("portfolio-theme", t);
   });
 
-  /* ---------- 2. Responsive Hamburger Menu ---------- */
-  const $menuToggle = $("#menuToggle");
-  const $navMenu = $("#navMenu");
-
-  function closeMobileMenu() {
-    $menuToggle.removeClass("is-open").attr("aria-expanded", "false");
-    $navMenu.removeClass("is-open");
-  }
-
-  $menuToggle.on("click", function () {
-    const isOpen = $navMenu.toggleClass("is-open").hasClass("is-open");
-    $(this).toggleClass("is-open", isOpen).attr("aria-expanded", String(isOpen));
+  // Mobile Menu
+  $toggle.click(function () {
+    let open = $menu.toggleClass("is-open").hasClass("is-open");
+    $(this).toggleClass("is-open", open).attr("aria-expanded", open);
   });
+  $(".nav-link").click(() => $menu.removeClass("is-open"));
 
-  // Close mobile menu when a nav link is clicked
-  $(".nav-link").on("click", closeMobileMenu);
-
-  // Close mobile menu when clicking outside the header
-  $(document).on("click", function (event) {
-    if (
-      $navMenu.hasClass("is-open") &&
-      !$(event.target).closest(".site-header").length
-    ) {
-      closeMobileMenu();
-    }
-  });
-
-  // Close mobile menu on Escape key
-  $(document).on("keydown", function (event) {
-    if (event.key === "Escape" && $navMenu.hasClass("is-open")) {
-      closeMobileMenu();
-      $menuToggle.trigger("focus");
-    }
-  });
-
-  /* ---------- 3. Active Navigation Highlight ---------- */
-  const currentPage =
-    window.location.pathname.split("/").pop().toLowerCase() || "index.html";
-
+  // Active Navigation
+  let page = location.pathname.split("/").pop().toLowerCase() || "index.html";
   $(".nav-link").each(function () {
-    const href = ($(this).attr("href") || "").toLowerCase();
-    const isActive = href === currentPage;
-    $(this).toggleClass("active", isActive);
-    if (isActive) {
-      $(this).attr("aria-current", "page");
-    } else {
-      $(this).removeAttr("aria-current");
+    if ($(this).attr("href").toLowerCase() === page)
+      $(this).addClass("active").attr("aria-current", "page");
+  });
+
+  // Smooth Scrolling
+  $('a[href^="#"]').click(function (e) {
+    let target = $($(this).attr("href"));
+    if (target.length) {
+      e.preventDefault();
+      $("html,body").animate({ scrollTop: target.offset().top - 86 }, 450);
     }
   });
 
-  /* ---------- 4. Smooth Scrolling for In-Page Anchors ---------- */
-  $('a[href^="#"]').on("click", function (event) {
-    const targetId = $(this).attr("href");
-    if (!targetId || targetId === "#") return;
-
-    const $target = $(targetId);
-    if (!$target.length) return;
-
-    event.preventDefault();
-    const headerHeight = $(".site-header").outerHeight() || 70;
-    const targetTop = $target.offset().top - headerHeight - 16;
-
-    $("html, body").animate({ scrollTop: targetTop }, 450);
-
-    // Move focus for keyboard accessibility without jumping scroll
-    $target.attr("tabindex", "-1").trigger("focus");
-  });
-
-  /* ---------- 5. Fade-in on Scroll & Animated Skill Bars ---------- */
-  function animateSkillBar(barEl) {
-    const $bar = $(barEl);
-    if ($bar.data("animated")) return;
-
-    const level = parseInt($bar.attr("data-level"), 10);
-    if (!Number.isNaN(level)) {
-      barEl.style.setProperty("--skill-level", level + "%");
-      $bar.css("width", level + "%").data("animated", true);
-    }
+  // Scroll Animations and Skill Bars
+  function show(el) {
+    $(el).addClass("is-visible");
+    if ($(el).hasClass("skill-fill"))
+      $(el).css("width", $(el).data("level") + "%");
   }
-
-  const revealElements = document.querySelectorAll(".reveal");
-  const skillBars = document.querySelectorAll(".skill-fill");
-
-  // Store CSS custom property on load so printing always shows final width
-  skillBars.forEach(function (bar) {
-    const level = parseInt(bar.getAttribute("data-level"), 10);
-    if (!Number.isNaN(level)) {
-      bar.style.setProperty("--skill-level", level + "%");
-    }
-  });
-
   if ("IntersectionObserver" in window) {
-    const revealObserver = new IntersectionObserver(
-      function (entries, observer) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-
-    revealElements.forEach(function (el) {
-      revealObserver.observe(el);
+    let observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          show(e.target); observer.unobserve(e.target);
+        }
+      });
     });
+    $(".reveal, .skill-fill").each((i, el) => observer.observe(el));
+  } else $(".reveal, .skill-fill").each((i, el) => show(el));
 
-    const skillObserver = new IntersectionObserver(
-      function (entries, observer) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            animateSkillBar(entry.target);
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.25 }
-    );
-
-    skillBars.forEach(function (bar) {
-      skillObserver.observe(bar);
-    });
-  } else {
-    // Fallback for older browsers without IntersectionObserver
-    $(".reveal").addClass("is-visible");
-    skillBars.forEach(animateSkillBar);
-  }
-
-  /* ---------- 6. Print / Download PDF Button ---------- */
-  $(".js-print-page").on("click", function () {
-    // Ensure all sections & skill bars are visible before opening print dialog
-    $(".reveal").addClass("is-visible");
-    skillBars.forEach(animateSkillBar);
+  // Print / Download PDF
+  $(".js-print-page").click(() => {
+    $(".reveal, .skill-fill").each((i, el) => show(el));
     window.print();
   });
 
-  /* ---------- 7. Contact Form Validation (Front-End Only) ---------- */
-  const $contactForm = $("#contactForm");
-  if ($contactForm.length) {
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-    const $status = $("#formStatus");
-
-    const validators = {
-      fullName: function (value) {
-        if (!value) return "Please enter your full name.";
-        if (value.length < 2) return "Name must be at least 2 characters long.";
-        return "";
-      },
-      email: function (value) {
-        if (!value) return "Please enter your email address.";
-        if (!emailRegex.test(value)) return "Please enter a valid email address.";
-        return "";
-      },
-      subject: function (value) {
-        if (!value) return "Please enter a subject for your message.";
-        if (value.length < 3) return "Subject must be at least 3 characters long.";
-        return "";
-      },
-      message: function (value) {
-        if (!value) return "Please write a brief message.";
-        if (value.length < 15) {
-          return "Message must be at least 15 characters long.";
-        }
-        return "";
-      },
+  // Contact Form Validation
+  $("#contactForm").submit(function (e) {
+    e.preventDefault();
+    let valid = true, name = $("#fullName").val().trim();
+    const rules = {
+      fullName: v => v.length >= 2 ? "" : "Enter a valid name.",
+      email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? "" : "Enter a valid email.",
+      subject: v => v.length >= 3 ? "" : "Enter a subject.",
+      message: v => v.length >= 15 ? "" : "Message must contain 15 characters."
     };
 
-    function validateField($field) {
-      const id = $field.attr("id");
-      const validator = validators[id];
-      if (!validator) return true;
-
-      const value = $.trim($field.val());
-      const errorMessage = validator(value);
-      const $error = $("#" + id + "Error");
-
-      if (errorMessage) {
-        $field.addClass("is-invalid").removeClass("is-valid").attr("aria-invalid", "true");
-        $error.text(errorMessage).addClass("is-visible");
-        return false;
-      }
-
-      $field.removeClass("is-invalid").addClass("is-valid").attr("aria-invalid", "false");
-      $error.text("").removeClass("is-visible");
-      return true;
-    }
-
-    // Live validation while typing or leaving a field
-    $contactForm.find(".form-control").on("blur input", function () {
-      validateField($(this));
-      if ($status.hasClass("error")) {
-        $status.removeClass("is-visible error success").text("");
-      }
+    $.each(rules, function (id, check) {
+      let $f = $("#" + id), error = check($f.val().trim());
+      $f.toggleClass("is-invalid", !!error).toggleClass("is-valid", !error)
+        .attr("aria-invalid", !!error);
+      $("#" + id + "Error").text(error).toggleClass("is-visible", !!error);
+      if (error) valid = false;
     });
 
-    $contactForm.on("submit", function (event) {
-      event.preventDefault();
+    $("#formStatus").removeClass("error success").addClass("is-visible " + (valid ? "success" : "error"))
+      .text(valid ? "Thank you, " + name + "! Your message is validated. (Demo only; no email sent.)" : "Please fix the highlighted errors.");
 
-      let allValid = true;
-      let $firstInvalid = null;
+    if (valid) this.reset();
+  });
 
-      $contactForm.find(".form-control").each(function () {
-        const $field = $(this);
-        const valid = validateField($field);
-        if (!valid) {
-          allValid = false;
-          if (!$firstInvalid) $firstInvalid = $field;
-        }
-      });
-
-      if (!allValid) {
-        $status
-          .removeClass("success")
-          .addClass("is-visible error")
-          .text("Please fix the highlighted errors before submitting.");
-        if ($firstInvalid) $firstInvalid.trigger("focus");
-        return;
-      }
-
-      const senderName = $.trim($("#fullName").val());
-      $status
-        .removeClass("error")
-        .addClass("is-visible success")
-        .text(
-          "Thank you, " +
-            senderName +
-            "! Your message has been validated successfully. (Demo mode: no email was sent.)"
-        );
-
-      $contactForm[0].reset();
-      $contactForm.find(".form-control").removeClass("is-valid is-invalid").removeAttr("aria-invalid");
-    });
-  }
-
-  /* ---------- 8. Dynamic Footer Year ---------- */
+  // Footer Year
   $("#currentYear").text(new Date().getFullYear());
-  $body.addClass("js-ready");
+  $("body").addClass("js-ready");
 });
