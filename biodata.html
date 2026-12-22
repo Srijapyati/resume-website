@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal Bio-data of Srija including personal details, languages known, hobbies, contact details, and declaration."
+    />
+    <title>Bio-data — Srija</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Shared Header & Navigation -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a class="brand" href="index.html" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>Srija</span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="resume.html">Resume</a></li>
+            <li><a class="nav-link active" href="biodata.html">Bio-data</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Switch to dark mode"
+          >
+            <svg
+              class="icon-moon"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"
+              />
+            </svg>
+            <svg
+              class="icon-sun"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                stroke-linecap="round"
+                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
+              />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navMenu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <section class="page-header">
+        <div class="container page-header-inner">
+          <div>
+            <span class="eyebrow">Personal Profile</span>
+            <h1>Bio-data</h1>
+            <p class="page-subtitle">
+              A concise, print-ready summary of my personal information and
+              declaration.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn btn-secondary no-print js-print-page"
+            title="Print or save this Bio-data as PDF"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path
+                d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
+              />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            Print Bio-data
+          </button>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="container">
+          <article class="card reveal">
+            <h2 class="section-heading">
+              <span class="section-heading-accent" aria-hidden="true"></span>
+              Personal Details
+            </h2>
+
+            <!-- Replace placeholder rows below with your actual details -->
+            <div class="table-wrapper">
+              <table class="data-table biodata-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Full Name</th>
+                    <td>Srija</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Father&rsquo;s Name</th>
+                    <td>Srinivas</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Date of Birth</th>
+                    <td>04 September 2006</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Gender</th>
+                    <td>Female</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Nationality</th>
+                    <td>Indian</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Languages Known</th>
+                    <td>English, Hindi, Kannada</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Address</th>
+                    <td>
+                      #42, 3rd Cross, Indiranagar, Bengaluru &ndash; 560038,
+                      Karnataka, India
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Phone</th>
+                    <td>
+                      <a href="tel:+919876543210">+91 98765 43210</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Email</th>
+                    <td>
+                      <a href="mailto:srija@example.com">
+                        srija@example.com
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Hobbies</th>
+                    <td>
+                      Web design, chess, photography, reading tech blogs, and
+                      cycling
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Declaration Section -->
+            <section class="declaration-box" aria-labelledby="declaration-title">
+              <h3 id="declaration-title">Declaration</h3>
+              <p>
+                I hereby declare that all the information furnished above is
+                true, complete, and accurate to the best of my knowledge and
+                belief.
+              </p>
+
+              <div class="signature-row">
+                <div>
+                  <p><strong>Place:</strong> Bengaluru, India</p>
+                  <p><strong>Date:</strong> 22 December 2026</p>
+                </div>
+                <div class="signature-block">
+                  <div class="signature-line" aria-hidden="true"></div>
+                  <p><strong>Srija</strong></p>
+                </div>
+              </div>
+            </section>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="currentYear">2026</span> Srija. Built with
+          HTML5, CSS3 &amp; jQuery.
+        </p>
+        <ul class="footer-links" aria-label="Footer navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      defer
+    ></script>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

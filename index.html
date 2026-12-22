@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio, resume, and bio-data website of Srija — Computer Science undergraduate and aspiring web developer."
+    />
+    <title>Srija — Personal Website</title>
+
+    <!-- Optional Google Fonts with system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Shared Header & Navigation -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a class="brand" href="index.html" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>Srija</span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link active" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="resume.html">Resume</a></li>
+            <li><a class="nav-link" href="biodata.html">Bio-data</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Switch to dark mode"
+          >
+            <!-- Moon Icon (shown in light mode) -->
+            <svg
+              class="icon-moon"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"
+              />
+            </svg>
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg
+              class="icon-sun"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                stroke-linecap="round"
+                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
+              />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navMenu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- Hero Section (Replace placeholder details with your own) -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <span class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              Open to Internships &amp; Entry-Level Roles
+            </span>
+            <h1>Hi, I&rsquo;m Srija</h1>
+            <p class="hero-tagline">
+              B.E. Computer Science undergraduate passionate about building clean,
+              accessible, and responsive web applications that solve real-world
+              problems.
+            </p>
+
+            <ul class="hero-meta" aria-label="Quick profile details">
+              <li>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                ABC Institute of Technology
+              </li>
+              <li>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Bengaluru, India
+              </li>
+            </ul>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="resume.html">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                  />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+                View Resume
+              </a>
+              <a class="btn btn-secondary" href="biodata.html">View Bio-data</a>
+              <a class="btn btn-ghost" href="contact.html">Contact Me</a>
+            </div>
+          </div>
+
+          <figure class="hero-photo-card reveal">
+            <div class="profile-frame">
+              <img
+                src="images/profile-placeholder.svg"
+                alt="Portrait placeholder for Srija"
+                width="240"
+                height="240"
+              />
+            </div>
+            <figcaption class="photo-caption">
+              Replace <code>images/profile-placeholder.svg</code> with your photo
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Quick Navigation Highlights -->
+      <section class="page-section" aria-labelledby="explore-heading">
+        <div class="container">
+          <h2 id="explore-heading" class="section-heading">
+            <span class="section-heading-accent" aria-hidden="true"></span>
+            Explore My Profile
+          </h2>
+
+          <div class="highlights-grid">
+            <article class="card card-interactive highlight-card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="2" y="7" width="20" height="14" rx="2" />
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                </svg>
+              </div>
+              <h3>Resume</h3>
+              <p>
+                Review my academic qualifications, technical skills, featured
+                projects, internships, certifications, and achievements.
+              </p>
+              <a class="highlight-link" href="resume.html">
+                Go to Resume &rarr;
+              </a>
+            </article>
+
+            <article class="card card-interactive highlight-card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+              <h3>Bio-data</h3>
+              <p>
+                View structured personal details, languages known, hobbies,
+                contact particulars, and formal declaration ready for print.
+              </p>
+              <a class="highlight-link" href="biodata.html">
+                Go to Bio-data &rarr;
+              </a>
+            </article>
+
+            <article class="card card-interactive highlight-card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <h3>Contact</h3>
+              <p>
+                Reach out for collaboration, internship opportunities, or
+                project inquiries through my details or validated message form.
+              </p>
+              <a class="highlight-link" href="contact.html">
+                Get in Touch &rarr;
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="currentYear">2026</span> Srija. Built with
+          HTML5, CSS3 &amp; jQuery.
+        </p>
+        <ul class="footer-links" aria-label="Footer navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- jQuery CDN + Custom Script -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      defer
+    ></script>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

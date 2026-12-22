@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="avatarTitle avatarDesc">
+  <title id="avatarTitle">Profile photo placeholder</title>
+  <desc id="avatarDesc">Minimalist circular silhouette placeholder for a personal portrait photo.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff" />
+      <stop offset="50%" stop-color="#c7d2fe" />
+      <stop offset="100%" stop-color="#bfdbfe" />
+    </linearGradient>
+    <linearGradient id="fgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="160" fill="url(#bgGrad)" />
+  <circle cx="160" cy="122" r="52" fill="url(#fgGrad)" opacity="0.9" />
+  <path d="M62 276c14-56 54-86 98-86s84 30 98 86a159 159 0 0 1-196 0z" fill="url(#fgGrad)" opacity="0.9" />
+  <circle cx="160" cy="160" r="154" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="6" />
+</svg>
