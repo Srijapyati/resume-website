@@ -98,3 +98,16 @@ input,textarea {
   button,nav,footer { display:none; }
   body { background:white; color:black; }
 }
+
+#menuToggle {
+  display: none;
+}
+
+.hero img {
+  display: block;
+  margin: 20px auto 0;
+  width: 175px;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 50%;
+}
