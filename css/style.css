@@ -15,7 +15,7 @@
   --bg-page: #f8fafc;
   --bg-surface: #ffffff;
   --bg-surface-alt: #f1f5f9;
-  --bg-nav: rgba(255, 255, 255, 0.9);
+  --bg-nav: #ffffff;
   --text-main: #0f172a;
   --text-muted: #475569;
   --text-subtle: #64748b;
@@ -56,7 +56,7 @@
   --bg-page: #0b1120;
   --bg-surface: #111827;
   --bg-surface-alt: #1e293b;
-  --bg-nav: rgba(11, 17, 32, 0.9);
+  --bg-nav: #0b1120;
   --text-main: #f1f5f9;
   --text-muted: #cbd5e1;
   --text-subtle: #94a3b8;
@@ -189,8 +189,6 @@ ul {
   z-index: 1000;
   height: var(--nav-height);
   background: var(--bg-nav);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-color);
   transition: background-color var(--transition), border-color var(--transition);
 }
