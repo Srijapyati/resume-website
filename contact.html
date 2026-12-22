@@ -1,353 +1,122 @@
+
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Contact Srija — Email, phone, social links, and a validated message form."
-    />
-    <title>Contact — Srija</title>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact - Srija</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container nav-container">
+<a class="brand" href="index.html">Srija</a>
+<nav class="nav-menu" id="navMenu">
+<ul class="nav-list">
+<li><a href="index.html">Home</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="biodata.html">Bio-data</a></li>
+<li><a class="nav-link active" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="nav-actions">
+<button class="theme-toggle" id="themeToggle">Theme</button>
+<button class="menu-toggle" id="menuToggle">☰</button>
+</div>
+</div>
+</header>
 
-    <!-- Shared Header & Navigation -->
-    <header class="site-header">
-      <div class="container nav-container">
-        <a class="brand" href="index.html" aria-label="Home">
-          <span class="brand-mark" aria-hidden="true">S</span>
-          <span>Srija</span>
-        </a>
+<main id="main-content">
+<section class="page-header">
+<div class="container">
+<span class="eyebrow">Get In Touch</span>
+<h1>Contact Me</h1>
+<p>Have an internship opportunity, project idea, or question? Feel free to reach out.</p>
+</div>
+</section>
 
-        <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
-          <ul class="nav-list">
-            <li><a class="nav-link" href="index.html">Home</a></li>
-            <li><a class="nav-link" href="resume.html">Resume</a></li>
-            <li><a class="nav-link" href="biodata.html">Bio-data</a></li>
-            <li><a class="nav-link active" href="contact.html">Contact</a></li>
-          </ul>
-        </nav>
+<section class="page-section">
+<div class="container contact-grid">
 
-        <div class="nav-actions">
-          <button
-            type="button"
-            class="theme-toggle"
-            id="themeToggle"
-            aria-label="Switch to dark mode"
-            aria-pressed="false"
-            title="Switch to dark mode"
-          >
-            <svg
-              class="icon-moon"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              stroke-width="2"
-              aria-hidden="true"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"
-              />
-            </svg>
-            <svg
-              class="icon-sun"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              stroke-width="2"
-              aria-hidden="true"
-            >
-              <circle cx="12" cy="12" r="4" />
-              <path
-                stroke-linecap="round"
-                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
-              />
-            </svg>
-          </button>
+<article class="card reveal">
+<h2 class="section-heading">Contact Details</h2>
+<ul class="contact-list">
+<li class="contact-item">
+<div><span class="contact-label">Email</span>
+<a href="mailto:srija@example.com">srija@example.com</a></div>
+</li>
+<li class="contact-item">
+<div><span class="contact-label">Phone</span>
+<a href="tel:+919876543210">+91 98765 43210</a></div>
+</li>
+<li class="contact-item">
+<div><span class="contact-label">Location</span>
+<span>Indiranagar, Bengaluru - 560038, India</span></div>
+</li>
+</ul>
 
-          <button
-            type="button"
-            class="menu-toggle"
-            id="menuToggle"
-            aria-label="Toggle navigation menu"
-            aria-expanded="false"
-            aria-controls="navMenu"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </div>
-    </header>
+<h3 class="social-heading">Social Links</h3>
+<ul class="social-links">
+<li><a class="social-pill" href="https://github.com/yourusername">GitHub</a></li>
+<li><a class="social-pill" href="https://linkedin.com/in/yourusername">LinkedIn</a></li>
+<li><a class="social-pill" href="https://x.com/yourusername">Twitter</a></li>
+<li><a class="social-pill" href="mailto:srija@example.com">Email</a></li>
+</ul>
+</article>
 
-    <!-- Main Content -->
-    <main id="main-content">
-      <section class="page-header">
-        <div class="container">
-          <span class="eyebrow">Get In Touch</span>
-          <h1>Contact Me</h1>
-          <p class="page-subtitle">
-            Have an internship opportunity, project idea, or question? Feel free
-            to reach out using the details or form below.
-          </p>
-        </div>
-      </section>
+<article class="card reveal">
+<h2 class="section-heading">Send a Message</h2>
+<form id="contactForm" class="form-grid" novalidate>
 
-      <section class="page-section">
-        <div class="container contact-grid">
-          <!-- Contact Details & Social Links -->
-          <article class="card reveal">
-            <h2 class="section-heading">
-              <span class="section-heading-accent" aria-hidden="true"></span>
-              Contact Details
-            </h2>
+<div class="form-group">
+<label for="fullName">Full Name *</label>
+<input type="text" id="fullName" name="fullName" class="form-control" placeholder="Enter your full name" required>
+<span id="fullNameError" class="error-message"></span>
+</div>
 
-            <ul class="contact-list">
-              <li class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <rect x="2" y="4" width="20" height="16" rx="2" />
-                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                  </svg>
-                </span>
-                <div>
-                  <span class="contact-label">Email</span>
-                  <a href="mailto:srija@example.com">
-                    srija@example.com
-                  </a>
-                </div>
-              </li>
+<div class="form-group">
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
+<span id="emailError" class="error-message"></span>
+</div>
 
-              <li class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <path
-                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"
-                    />
-                  </svg>
-                </span>
-                <div>
-                  <span class="contact-label">Phone</span>
-                  <a href="tel:+919876543210">+91 98765 43210</a>
-                </div>
-              </li>
+<div class="form-group">
+<label for="subject">Subject *</label>
+<input type="text" id="subject" name="subject" class="form-control" placeholder="Enter subject" required>
+<span id="subjectError" class="error-message"></span>
+</div>
 
-              <li class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                </span>
-                <div>
-                  <span class="contact-label">Location</span>
-                  <span>Indiranagar, Bengaluru &ndash; 560038, India</span>
-                </div>
-              </li>
-            </ul>
+<div class="form-group">
+<label for="message">Message *</label>
+<textarea id="message" name="message" class="form-control" placeholder="Write your message" required></textarea>
+<span id="messageError" class="error-message"></span>
+</div>
 
-            <h3 class="social-heading">Social Links</h3>
-            <ul class="social-links" aria-label="Social media profiles">
-              <li>
-                <a
-                  class="social-pill"
-                  href="https://github.com/yourusername"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub
-                </a>
-              </li>
-              <li>
-                <a
-                  class="social-pill"
-                  href="https://linkedin.com/in/yourusername"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  LinkedIn
-                </a>
-              </li>
-              <li>
-                <a
-                  class="social-pill"
-                  href="https://x.com/yourusername"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  X / Twitter
-                </a>
-              </li>
-              <li>
-                <a class="social-pill" href="mailto:srija@example.com">
-                  Email
-                </a>
-              </li>
-            </ul>
-          </article>
+<div id="formStatus" class="form-status" role="status"></div>
+<button type="submit" class="btn btn-primary">Send Message</button>
+<p class="form-note">This is a demo form. No data is sent to a server.</p>
 
-          <!-- Front-end Validated Contact Form -->
-          <article class="card reveal">
-            <h2 class="section-heading">
-              <span class="section-heading-accent" aria-hidden="true"></span>
-              Send a Message
-            </h2>
+</form>
+</article>
 
-            <form id="contactForm" class="form-grid" novalidate>
-              <div class="form-group">
-                <label for="fullName">
-                  Full Name <span class="required-mark" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="text"
-                  id="fullName"
-                  name="fullName"
-                  class="form-control"
-                  placeholder="Enter your full name"
-                  autocomplete="name"
-                  aria-describedby="fullNameError"
-                  required
-                />
-                <span
-                  id="fullNameError"
-                  class="error-message"
-                  role="alert"
-                ></span>
-              </div>
+</div>
+</section>
+</main>
 
-              <div class="form-group">
-                <label for="email">
-                  Email Address
-                  <span class="required-mark" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  class="form-control"
-                  placeholder="you@example.com"
-                  autocomplete="email"
-                  aria-describedby="emailError"
-                  required
-                />
-                <span
-                  id="emailError"
-                  class="error-message"
-                  role="alert"
-                ></span>
-              </div>
+<footer class="site-footer">
+<div class="container footer-inner">
+<p>&copy; <span id="currentYear">2026</span> Srija. Built with HTML5, CSS3 & jQuery.</p>
+<ul class="footer-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="biodata.html">Bio-data</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</footer>
 
-              <div class="form-group">
-                <label for="subject">
-                  Subject <span class="required-mark" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  class="form-control"
-                  placeholder="e.g., Internship Opportunity"
-                  aria-describedby="subjectError"
-                  required
-                />
-                <span
-                  id="subjectError"
-                  class="error-message"
-                  role="alert"
-                ></span>
-              </div>
-
-              <div class="form-group">
-                <label for="message">
-                  Message <span class="required-mark" aria-hidden="true">*</span>
-                </label>
-                <textarea
-                  id="message"
-                  name="message"
-                  class="form-control"
-                  placeholder="Write your message (at least 15 characters)..."
-                  aria-describedby="messageError"
-                  required
-                ></textarea>
-                <span
-                  id="messageError"
-                  class="error-message"
-                  role="alert"
-                ></span>
-              </div>
-
-              <div
-                id="formStatus"
-                class="form-status"
-                role="status"
-                aria-live="polite"
-              ></div>
-
-              <div>
-                <button type="submit" class="btn btn-primary">
-                  Send Message
-                </button>
-              </div>
-
-              <p class="form-note">
-                Note: This is a front-end demo form with client-side validation.
-                No data is transmitted to a server.
-              </p>
-            </form>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <!-- Shared Footer -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>
-          &copy; <span id="currentYear">2026</span> Srija. Built with
-          HTML5, CSS3 &amp; jQuery.
-        </p>
-        <ul class="footer-links" aria-label="Footer navigation">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="resume.html">Resume</a></li>
-          <li><a href="biodata.html">Bio-data</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-    </footer>
-
-    <script
-      src="https://code.jquery.com/jquery-3.7.1.min.js"
-      defer
-    ></script>
-    <script src="js/script.js" defer></script>
-  </body>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+<script src="js/script.js" defer></script>
+</body>
 </html>
