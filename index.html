@@ -1,109 +1,62 @@
 
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Srija - Personal Website</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Srija | Home</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
 <header class="site-header">
-  <div class="container nav-container">
-    <a class="brand" href="index.html">Srija</a>
-
-    <nav class="nav-menu" id="navMenu">
-      <ul class="nav-list">
-        <li><a class="nav-link active" href="index.html">Home</a></li>
-        <li><a class="nav-link" href="resume.html">Resume</a></li>
-        <li><a class="nav-link" href="biodata.html">Bio-data</a></li>
-        <li><a class="nav-link" href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle">☾</button>
-      <button class="menu-toggle" id="menuToggle">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
+<div class="container nav-container">
+<a class="brand" href="index.html">S Srija</a>
+<button id="menuToggle" class="menu-toggle"><span></span><span></span><span></span></button>
+<nav id="navMenu" class="nav-menu">
+<div class="nav-list">
+<a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="resume.html">Resume</a>
+<a class="nav-link" href="biodata.html">Bio-data</a>
+<a class="nav-link" href="contact.html">Contact</a>
+</div>
+</nav>
+<button id="themeToggle" class="theme-toggle">🌙</button>
+</div>
 </header>
 
 <main id="main-content">
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content reveal">
-        <span class="hero-badge">Open to Internships & Entry-Level Roles</span>
-        <h1>Hi, I'm Srija</h1>
-        <p class="hero-tagline">
-          B.E. Computer Science student interested in building
-          responsive and user-friendly web applications.
-        </p>
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<p class="hero-badge">Open to Internships & Entry-Level Roles</p>
+<h1>Hi, I'm Srija</h1>
+<p class="hero-tagline">B.E. Computer Science student passionate about web development.</p>
+<p class="hero-meta">Sir M Visvesvaraya Institute of Technology | Bengaluru, India</p>
+<div class="hero-actions">
+<a href="resume.html" class="btn btn-primary">View Resume</a>
+<a href="biodata.html" class="btn btn-secondary">Bio-data</a>
+<a href="contact.html" class="btn btn-ghost">Contact Me</a>
+</div>
+</div>
+<div class="hero-photo-card">
+<div class="profile-frame"><img src="images/profile.jpg" alt="Srija"></div>
+</div>
+</div>
+</section>
 
-        <ul class="hero-meta">
-          <li>🎓 Sir M Visvesvaraya Institute of Technology</li>
-          <li>📍 Bengaluru, India</li>
-        </ul>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="resume.html">View Resume</a>
-          <a class="btn btn-secondary" href="biodata.html">View Bio-data</a>
-          <a class="btn btn-ghost" href="contact.html">Contact Me</a>
-        </div>
-      </div>
-
-      <figure class="hero-photo-card reveal">
-        <div class="profile-frame">
-          <img src="images/profile.jpg" alt="Srija" width="240" height="240">
-        </div>
-      </figure>
-    </div>
-  </section>
-
-  <section class="page-section">
-    <div class="container">
-      <h2 class="section-heading">Explore My Profile</h2>
-
-      <div class="highlights-grid">
-        <article class="card card-interactive highlight-card reveal">
-          <div class="highlight-icon">💼</div>
-          <h3>Resume</h3>
-          <p>View my education, skills, projects and achievements.</p>
-          <a class="highlight-link" href="resume.html">Go to Resume →</a>
-        </article>
-
-        <article class="card card-interactive highlight-card reveal">
-          <div class="highlight-icon">👤</div>
-          <h3>Bio-data</h3>
-          <p>View my personal details, hobbies and languages.</p>
-          <a class="highlight-link" href="biodata.html">Go to Bio-data →</a>
-        </article>
-
-        <article class="card card-interactive highlight-card reveal">
-          <div class="highlight-icon">✉️</div>
-          <h3>Contact</h3>
-          <p>Contact me for projects and internship opportunities.</p>
-          <a class="highlight-link" href="contact.html">Get in Touch →</a>
-        </article>
-      </div>
-    </div>
-  </section>
+<section class="page-section container">
+<h2 class="section-heading">Explore My Profile</h2>
+<div class="highlights-grid">
+<div class="card highlight-card"><h3>Resume</h3><p>Education, skills and projects.</p><a href="resume.html">View Resume →</a></div>
+<div class="card highlight-card"><h3>Bio-data</h3><p>Personal details and declaration.</p><a href="biodata.html">View Bio-data →</a></div>
+<div class="card highlight-card"><h3>Contact</h3><p>Get in touch with me.</p><a href="contact.html">Contact Me →</a></div>
+</div>
+</section>
 </main>
 
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <p>© 2026 Srija. Built with HTML, CSS & jQuery.</p>
-    <ul class="footer-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="biodata.html">Bio-data</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-</footer>
-
+<footer class="site-footer"><div class="container footer-inner">
+<p>© <span id="currentYear"></span> Srija</p>
+</div></footer>
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="js/script.js"></script>
 </body>

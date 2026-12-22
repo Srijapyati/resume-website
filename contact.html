@@ -2,121 +2,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact - Srija</title>
-<link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Srija | Contact</title><link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<header class="site-header"><div class="container nav-container">
+<a class="brand" href="index.html">S Srija</a>
+<button id="menuToggle" class="menu-toggle"><span></span><span></span><span></span></button>
+<nav id="navMenu" class="nav-menu"><div class="nav-list">
+<a class="nav-link" href="index.html">Home</a><a class="nav-link" href="resume.html">Resume</a>
+<a class="nav-link" href="biodata.html">Bio-data</a><a class="nav-link" href="contact.html">Contact</a>
+</div></nav><button id="themeToggle" class="theme-toggle">🌙</button>
+</div></header>
 
-<header class="site-header">
-<div class="container nav-container">
-<a class="brand" href="index.html">Srija</a>
-<nav class="nav-menu" id="navMenu">
-<ul class="nav-list">
-<li><a href="index.html">Home</a></li>
-<li><a href="resume.html">Resume</a></li>
-<li><a href="biodata.html">Bio-data</a></li>
-<li><a class="nav-link active" href="contact.html">Contact</a></li>
-</ul>
-</nav>
-<div class="nav-actions">
-<button class="theme-toggle" id="themeToggle">Theme</button>
-<button class="menu-toggle" id="menuToggle">☰</button>
-</div>
-</div>
-</header>
+<main id="main-content" class="container page-section">
+<p class="eyebrow">Get In Touch</p><h1>Contact Me</h1>
+<div class="contact-grid">
+<section class="card"><h2>Contact Details</h2>
+<p>Email: srija@example.com</p><p>Phone: +91 98765 43210</p>
+<p>Location: Bengaluru, India</p></section>
 
-<main id="main-content">
-<section class="page-header">
-<div class="container">
-<span class="eyebrow">Get In Touch</span>
-<h1>Contact Me</h1>
-<p>Have an internship opportunity, project idea, or question? Feel free to reach out.</p>
-</div>
-</section>
-
-<section class="page-section">
-<div class="container contact-grid">
-
-<article class="card reveal">
-<h2 class="section-heading">Contact Details</h2>
-<ul class="contact-list">
-<li class="contact-item">
-<div><span class="contact-label">Email</span>
-<a href="mailto:srija@example.com">srija@example.com</a></div>
-</li>
-<li class="contact-item">
-<div><span class="contact-label">Phone</span>
-<a href="tel:+919876543210">+91 98765 43210</a></div>
-</li>
-<li class="contact-item">
-<div><span class="contact-label">Location</span>
-<span>Indiranagar, Bengaluru - 560038, India</span></div>
-</li>
-</ul>
-
-<h3 class="social-heading">Social Links</h3>
-<ul class="social-links">
-<li><a class="social-pill" href="https://github.com/yourusername">GitHub</a></li>
-<li><a class="social-pill" href="https://linkedin.com/in/yourusername">LinkedIn</a></li>
-<li><a class="social-pill" href="https://x.com/yourusername">Twitter</a></li>
-<li><a class="social-pill" href="mailto:srija@example.com">Email</a></li>
-</ul>
-</article>
-
-<article class="card reveal">
-<h2 class="section-heading">Send a Message</h2>
-<form id="contactForm" class="form-grid" novalidate>
-
-<div class="form-group">
-<label for="fullName">Full Name *</label>
-<input type="text" id="fullName" name="fullName" class="form-control" placeholder="Enter your full name" required>
-<span id="fullNameError" class="error-message"></span>
-</div>
-
-<div class="form-group">
-<label for="email">Email Address *</label>
-<input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
-<span id="emailError" class="error-message"></span>
-</div>
-
-<div class="form-group">
-<label for="subject">Subject *</label>
-<input type="text" id="subject" name="subject" class="form-control" placeholder="Enter subject" required>
-<span id="subjectError" class="error-message"></span>
-</div>
-
-<div class="form-group">
-<label for="message">Message *</label>
-<textarea id="message" name="message" class="form-control" placeholder="Write your message" required></textarea>
-<span id="messageError" class="error-message"></span>
-</div>
-
-<div id="formStatus" class="form-status" role="status"></div>
-<button type="submit" class="btn btn-primary">Send Message</button>
-<p class="form-note">This is a demo form. No data is sent to a server.</p>
-
+<section class="card"><h2>Send a Message</h2>
+<form id="contactForm" class="form-grid">
+<div class="form-group"><label>Full Name *</label><input id="fullName" class="form-control" placeholder="Your name"><small id="fullNameError" class="error-message"></small></div>
+<div class="form-group"><label>Email *</label><input id="email" class="form-control" placeholder="Your email"><small id="emailError" class="error-message"></small></div>
+<div class="form-group"><label>Subject *</label><input id="subject" class="form-control" placeholder="Subject"><small id="subjectError" class="error-message"></small></div>
+<div class="form-group"><label>Message *</label><textarea id="message" class="form-control" placeholder="Your message"></textarea><small id="messageError" class="error-message"></small></div>
+<button class="btn btn-primary" type="submit">Send Message</button>
+<p id="formStatus" class="form-status"></p>
 </form>
-</article>
-
-</div>
-</section>
+</section></div>
 </main>
 
-<footer class="site-footer">
-<div class="container footer-inner">
-<p>&copy; <span id="currentYear">2026</span> Srija. Built with HTML5, CSS3 & jQuery.</p>
-<ul class="footer-links">
-<li><a href="index.html">Home</a></li>
-<li><a href="resume.html">Resume</a></li>
-<li><a href="biodata.html">Bio-data</a></li>
-<li><a href="contact.html">Contact</a></li>
-</ul>
-</div>
-</footer>
-
-<script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-<script src="js/script.js" defer></script>
-</body>
-</html>
+<footer class="site-footer"><div class="container">© <span id="currentYear"></span> Srija</div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/script.js"></script>
+</body></html>

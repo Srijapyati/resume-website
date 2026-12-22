@@ -1,189 +1,59 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Resume - Srija</title>
-<link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Srija | Resume</title><link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<header class="site-header"><div class="container nav-container">
+<a class="brand" href="index.html">S Srija</a>
+<button id="menuToggle" class="menu-toggle"><span></span><span></span><span></span></button>
+<nav id="navMenu" class="nav-menu"><div class="nav-list">
+<a class="nav-link" href="index.html">Home</a><a class="nav-link" href="resume.html">Resume</a>
+<a class="nav-link" href="biodata.html">Bio-data</a><a class="nav-link" href="contact.html">Contact</a>
+</div></nav><button id="themeToggle" class="theme-toggle">🌙</button>
+</div></header>
 
-<header class="site-header">
-<div class="container nav-container">
-<a class="brand" href="index.html">Srija</a>
-<nav class="nav-menu" id="navMenu">
-<ul class="nav-list">
-<li><a href="index.html">Home</a></li>
-<li><a class="nav-link active" href="resume.html">Resume</a></li>
-<li><a href="biodata.html">Bio-data</a></li>
-<li><a href="contact.html">Contact</a></li>
-</ul>
-</nav>
-<div class="nav-actions">
-<button class="theme-toggle" id="themeToggle">Theme</button>
-<button class="menu-toggle" id="menuToggle">☰</button>
-</div>
-</div>
-</header>
+<main id="main-content" class="container page-section">
+<p class="eyebrow">Curriculum Vitae</p><h1>Srija</h1>
+<p>B.E. Computer Science | Bengaluru, India</p>
 
-<main id="main-content">
+<section class="card"><h2>Career Objective</h2>
+<p>Motivated Computer Science undergraduate interested in web development, data structures and software engineering.</p></section>
 
-<section class="page-header">
-<div class="container page-header-inner">
-<div>
-<span class="eyebrow">Curriculum Vitae</span>
-<h1>Srija</h1>
-<p>B.E. Computer Science & Engineering | srija@example.com | +91 98765 43210 | Bengaluru</p>
-</div>
-<button class="btn btn-primary no-print js-print-page" onclick="window.print()">Download Resume (PDF)</button>
-</div>
-</section>
+<section class="card"><h2>Education</h2>
+<div class="table-wrapper"><table class="data-table">
+<tr><th>Qualification</th><th>Institution</th><th>Year</th></tr>
+<tr><td>B.E. CSE</td><td>Sir M Visvesvaraya Institute of Technology</td><td>2023–2027</td></tr>
+<tr><td>Class XII</td><td>National Public School</td><td>2023</td></tr>
+<tr><td>Class X</td><td>National Public School</td><td>2021</td></tr>
+</table></div></section>
 
-<section class="page-section">
-<div class="container">
+<section class="card"><h2>Technical Skills</h2>
+<p>HTML, CSS, JavaScript, Python, SQL, Git and GitHub</p></section>
 
-<nav class="quick-nav no-print">
-<a href="#objective">Objective</a>
-<a href="#education">Education</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#experience">Experience</a>
-<a href="#certifications">Certifications</a>
-<a href="#achievements">Achievements</a>
-</nav>
+<section class="card"><h2>Projects</h2>
+<h3>Personal Portfolio Website</h3><p>Responsive website using HTML, CSS and jQuery.</p>
+<h3>Campus Task Tracker</h3><p>Study planner using JavaScript and localStorage.</p>
+<h3>Library Management System</h3><p>Python and MySQL based project.</p>
+<h3>Weather Dashboard</h3><p>Weather application using REST API.</p></section>
 
-<div class="resume-stack">
+<section class="card"><h2>Experience</h2>
+<h3>Web Development Intern</h3><p>BrightPixel Digital Solutions, Bengaluru | May–July 2026</p>
+<h3>Coding Club Volunteer</h3><p>Sir M Visvesvaraya Institute of Technology</p></section>
 
-<section id="objective" class="card reveal">
-<h2 class="section-heading">Career Objective</h2>
-<p>Motivated Computer Science undergraduate with knowledge of web development, data structures and databases. Seeking an internship to improve my technical skills and develop useful applications.</p>
-</section>
-
-<section id="education" class="card reveal">
-<h2 class="section-heading">Education</h2>
-<div class="table-wrapper">
-<table class="data-table">
-<tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Score</th></tr>
-<tr><td>B.E. Computer Science</td><td>Sir M Visvesvaraya Institute of Technology</td><td>2023-2027</td><td>8.8 CGPA</td></tr>
-<tr><td>Class XII</td><td>National Public School</td><td>2023</td><td>94.2%</td></tr>
-<tr><td>Class X</td><td>National Public School</td><td>2021</td><td>95%</td></tr>
-</table>
-</div>
-</section>
-
-<section id="skills" class="card reveal">
-<h2 class="section-heading">Technical Skills</h2>
-<div class="skills-grid">
-<div class="skill-item"><div class="skill-header"><span>HTML5</span><span>92%</span></div><div class="skill-track"><div class="skill-fill" data-level="92"></div></div></div>
-<div class="skill-item"><div class="skill-header"><span>CSS3</span><span>88%</span></div><div class="skill-track"><div class="skill-fill" data-level="88"></div></div></div>
-<div class="skill-item"><div class="skill-header"><span>JavaScript & jQuery</span><span>82%</span></div><div class="skill-track"><div class="skill-fill" data-level="82"></div></div></div>
-<div class="skill-item"><div class="skill-header"><span>Python</span><span>85%</span></div><div class="skill-track"><div class="skill-fill" data-level="85"></div></div></div>
-<div class="skill-item"><div class="skill-header"><span>SQL</span><span>76%</span></div><div class="skill-track"><div class="skill-fill" data-level="76"></div></div></div>
-<div class="skill-item"><div class="skill-header"><span>Git & GitHub</span><span>80%</span></div><div class="skill-track"><div class="skill-fill" data-level="80"></div></div></div>
-</div>
-<ul class="soft-skills">
-<li class="tag">Responsive Design</li><li class="tag">Web Accessibility</li>
-<li class="tag">REST APIs</li><li class="tag">Teamwork</li>
-<li class="tag">Technical Writing</li>
-</ul>
-</section>
-
-<section id="projects" class="card reveal">
-<h2 class="section-heading">Projects</h2>
-<div class="projects-grid">
-<article class="project-card">
-<h3>Personal Portfolio & Bio-data Site</h3>
-<p>Responsive website with dark/light theme, skill bars and form validation.</p>
-<ul class="project-tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">jQuery</li></ul>
-<a href="https://github.com/yourusername/resume-site">Source Code</a>
-</article>
-<article class="project-card">
-<h3>Campus Task Tracker</h3>
-<p>Study planner to organize assignments and save tasks using localStorage.</p>
-<ul class="project-tags"><li class="tag">JavaScript</li><li class="tag">CSS</li></ul>
-<a href="https://github.com/yourusername/task-tracker">Source Code</a>
-</article>
-<article class="project-card">
-<h3>Library Management System</h3>
-<p>Python and MySQL project for book search, issue and return tracking.</p>
-<ul class="project-tags"><li class="tag">Python</li><li class="tag">MySQL</li></ul>
-<a href="https://github.com/yourusername/library-db">Source Code</a>
-</article>
-<article class="project-card">
-<h3>Weather Dashboard</h3>
-<p>Web app showing weather forecasts using a public API.</p>
-<ul class="project-tags"><li class="tag">HTML</li><li class="tag">Fetch API</li></ul>
-<a href="https://github.com/yourusername/weather-app">Source Code</a>
-</article>
-</div>
-</section>
-
-<section id="experience" class="card reveal">
-<h2 class="section-heading">Internships & Experience</h2>
-<div class="timeline">
-<article class="timeline-item">
-<h3>Web Development Intern</h3>
-<span class="timeline-date">May 2026 - Jul 2026</span>
-<p class="timeline-org">BrightPixel Digital Solutions, Bengaluru</p>
+<section class="card"><h2>Certifications & Achievements</h2>
 <ul class="clean-list">
-<li>Created responsive webpages using HTML, CSS and jQuery.</li>
-<li>Improved accessibility and keyboard navigation.</li>
-<li>Worked with a team using Git and GitHub.</li>
-</ul>
-</article>
-<article class="timeline-item">
-<h3>Student Volunteer - Coding Club</h3>
-<span class="timeline-date">Aug 2025 - Present</span>
-<p class="timeline-org">Sir M Visvesvaraya Institute of Technology</p>
-<ul class="clean-list">
-<li>Conducted HTML and CSS workshops.</li>
-<li>Maintained event registration pages and shared resources.</li>
-</ul>
-</article>
-</div>
-</section>
-
-<div class="two-col-grid">
-<section id="certifications" class="card reveal">
-<h2 class="section-heading">Certifications</h2>
-<ul class="clean-list">
-<li>Responsive Web Design - freeCodeCamp (2025)</li>
-<li>JavaScript Algorithms - freeCodeCamp (2025)</li>
-<li>SQL & Databases - Coursera (2024)</li>
-<li>Git & GitHub - Microsoft Learn (2024)</li>
-</ul>
-</section>
-
-<section id="achievements" class="card reveal">
-<h2 class="section-heading">Achievements</h2>
-<ul class="clean-list">
-<li>Finalist in Inter-College Web Hackathon 2026.</li>
-<li>Academic Excellence Scholarship.</li>
-<li>Solved 250+ coding problems.</li>
-<li>First place in UI Design Challenge 2025.</li>
-</ul>
-</section>
-</div>
-
-</div>
-</div>
-</section>
+<li>Responsive Web Design – freeCodeCamp</li>
+<li>JavaScript Algorithms – freeCodeCamp</li>
+<li>SQL & Databases – Coursera</li>
+<li>Git & GitHub Essentials</li>
+<li>College Web Hackathon Finalist</li>
+</ul></section>
+<button class="btn btn-primary js-print-page no-print">Print / Download PDF</button>
 </main>
 
-<footer class="site-footer">
-<div class="container footer-inner">
-<p>&copy; <span id="currentYear">2026</span> Srija. Built with HTML5, CSS3 & jQuery.</p>
-<ul class="footer-links">
-<li><a href="index.html">Home</a></li>
-<li><a href="resume.html">Resume</a></li>
-<li><a href="biodata.html">Bio-data</a></li>
-<li><a href="contact.html">Contact</a></li>
-</ul>
-</div>
-</footer>
-
-<script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-<script src="js/script.js" defer></script>
-</body>
-</html>
+<footer class="site-footer"><div class="container">© <span id="currentYear"></span> Srija</div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/script.js"></script>
+</body></html>

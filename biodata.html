@@ -1,102 +1,44 @@
 
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bio-data - Srija</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Srija | Bio-data</title><link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<header class="site-header"><div class="container nav-container">
+<a class="brand" href="index.html">S Srija</a>
+<button id="menuToggle" class="menu-toggle"><span></span><span></span><span></span></button>
+<nav id="navMenu" class="nav-menu"><div class="nav-list">
+<a class="nav-link" href="index.html">Home</a><a class="nav-link" href="resume.html">Resume</a>
+<a class="nav-link" href="biodata.html">Bio-data</a><a class="nav-link" href="contact.html">Contact</a>
+</div></nav><button id="themeToggle" class="theme-toggle">🌙</button>
+</div></header>
 
-<header class="site-header">
-  <div class="container nav-container">
-    <a class="brand" href="index.html">Srija</a>
-    <nav class="nav-menu" id="navMenu">
-      <ul class="nav-list">
-        <li><a class="nav-link" href="index.html">Home</a></li>
-        <li><a class="nav-link" href="resume.html">Resume</a></li>
-        <li><a class="nav-link active" href="biodata.html">Bio-data</a></li>
-        <li><a class="nav-link" href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle">☾</button>
-      <button class="menu-toggle" id="menuToggle">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
-</header>
+<main id="main-content" class="container page-section">
+<p class="eyebrow">Personal Profile</p><h1>Bio-data</h1>
+<section class="card"><h2>Personal Details</h2>
+<div class="table-wrapper"><table class="data-table biodata-table">
+<tr><th>Full Name</th><td>Srija</td></tr>
+<tr><th>Father's Name</th><td>Srinivas</td></tr>
+<tr><th>Date of Birth</th><td>04 September 2006</td></tr>
+<tr><th>Gender</th><td>Female</td></tr>
+<tr><th>Nationality</th><td>Indian</td></tr>
+<tr><th>Languages</th><td>English, Hindi, Kannada</td></tr>
+<tr><th>Address</th><td>Bengaluru, Karnataka, India</td></tr>
+<tr><th>Phone</th><td>+91 98765 43210</td></tr>
+<tr><th>Email</th><td>srija@example.com</td></tr>
+<tr><th>Hobbies</th><td>Web design, chess, photography and reading</td></tr>
+</table></div></section>
 
-<main id="main-content">
-  <section class="page-header">
-    <div class="container page-header-inner">
-      <div>
-        <span class="eyebrow">Personal Profile</span>
-        <h1>Bio-data</h1>
-        <p class="page-subtitle">Personal information and declaration.</p>
-      </div>
-      <button class="btn btn-secondary no-print js-print-page"
-        onclick="window.print()">Print Bio-data</button>
-    </div>
-  </section>
-
-  <section class="page-section">
-    <div class="container">
-      <article class="card reveal">
-        <h2 class="section-heading">Personal Details</h2>
-
-        <div class="table-wrapper">
-          <table class="data-table biodata-table">
-            <tbody>
-              <tr><th>Full Name</th><td>Srija</td></tr>
-              <tr><th>Father's Name</th><td>Srinivas</td></tr>
-              <tr><th>Date of Birth</th><td>04 September 2006</td></tr>
-              <tr><th>Gender</th><td>Female</td></tr>
-              <tr><th>Nationality</th><td>Indian</td></tr>
-              <tr><th>Languages</th><td>English, Hindi, Kannada</td></tr>
-              <tr><th>Address</th><td>#42, 3rd Cross, Indiranagar, Bengaluru - 560038</td></tr>
-              <tr><th>Phone</th><td><a href="tel:+919876543210">+91 98765 43210</a></td></tr>
-              <tr><th>Email</th><td><a href="mailto:srija@example.com">srija@example.com</a></td></tr>
-              <tr><th>Hobbies</th><td>Web design, chess, photography, reading and cycling</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <section class="declaration-box">
-          <h3>Declaration</h3>
-          <p>I hereby declare that all the information given above is true and correct to the best of my knowledge.</p>
-
-          <div class="signature-row">
-            <div>
-              <p><strong>Place:</strong> Bengaluru, India</p>
-              <p><strong>Date:</strong> 22 December 2026</p>
-            </div>
-            <div class="signature-block">
-              <div class="signature-line"></div>
-              <p><strong>Srija</strong></p>
-            </div>
-          </div>
-        </section>
-      </article>
-    </div>
-  </section>
+<section class="declaration-box"><h2>Declaration</h2>
+<p>I declare that all the above information is true to the best of my knowledge.</p>
+</section>
+<div class="signature-row"><p>Place: Bengaluru<br>Date: 22 December 2026</p>
+<div class="signature-block"><div class="signature-line"></div><b>Srija</b></div></div>
+<button class="btn btn-primary js-print-page no-print">Print / Download PDF</button>
 </main>
 
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <p>© 2026 Srija. Built with HTML, CSS & jQuery.</p>
-    <ul class="footer-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="biodata.html">Bio-data</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </div>
-</footer>
-
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="js/script.js"></script>
-</body>
-</html>
+<footer class="site-footer"><div class="container">© <span id="currentYear"></span> Srija</div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/script.js"></script>
+</body></html>
