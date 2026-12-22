@@ -1,559 +1,189 @@
+
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Resume of Srija — Objective, Education, Technical Skills, Projects, Experience, Certifications, and Achievements."
-    />
-    <title>Resume — Srija</title>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume - Srija</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="container nav-container">
+<a class="brand" href="index.html">Srija</a>
+<nav class="nav-menu" id="navMenu">
+<ul class="nav-list">
+<li><a href="index.html">Home</a></li>
+<li><a class="nav-link active" href="resume.html">Resume</a></li>
+<li><a href="biodata.html">Bio-data</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="nav-actions">
+<button class="theme-toggle" id="themeToggle">Theme</button>
+<button class="menu-toggle" id="menuToggle">☰</button>
+</div>
+</div>
+</header>
 
-    <!-- Shared Header & Navigation -->
-    <header class="site-header">
-      <div class="container nav-container">
-        <a class="brand" href="index.html" aria-label="Home">
-          <span class="brand-mark" aria-hidden="true">S</span>
-          <span>Srija</span>
-        </a>
+<main id="main-content">
 
-        <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
-          <ul class="nav-list">
-            <li><a class="nav-link" href="index.html">Home</a></li>
-            <li><a class="nav-link active" href="resume.html">Resume</a></li>
-            <li><a class="nav-link" href="biodata.html">Bio-data</a></li>
-            <li><a class="nav-link" href="contact.html">Contact</a></li>
-          </ul>
-        </nav>
+<section class="page-header">
+<div class="container page-header-inner">
+<div>
+<span class="eyebrow">Curriculum Vitae</span>
+<h1>Srija</h1>
+<p>B.E. Computer Science & Engineering | srija@example.com | +91 98765 43210 | Bengaluru</p>
+</div>
+<button class="btn btn-primary no-print js-print-page" onclick="window.print()">Download Resume (PDF)</button>
+</div>
+</section>
 
-        <div class="nav-actions">
-          <button
-            type="button"
-            class="theme-toggle"
-            id="themeToggle"
-            aria-label="Switch to dark mode"
-            aria-pressed="false"
-            title="Switch to dark mode"
-          >
-            <svg
-              class="icon-moon"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              stroke-width="2"
-              aria-hidden="true"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"
-              />
-            </svg>
-            <svg
-              class="icon-sun"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-              stroke-width="2"
-              aria-hidden="true"
-            >
-              <circle cx="12" cy="12" r="4" />
-              <path
-                stroke-linecap="round"
-                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
-              />
-            </svg>
-          </button>
+<section class="page-section">
+<div class="container">
 
-          <button
-            type="button"
-            class="menu-toggle"
-            id="menuToggle"
-            aria-label="Toggle navigation menu"
-            aria-expanded="false"
-            aria-controls="navMenu"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </div>
-    </header>
+<nav class="quick-nav no-print">
+<a href="#objective">Objective</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#certifications">Certifications</a>
+<a href="#achievements">Achievements</a>
+</nav>
 
-    <!-- Main Content -->
-    <main id="main-content">
-      <section class="page-header">
-        <div class="container page-header-inner">
-          <div>
-            <span class="eyebrow">Curriculum Vitae</span>
-            <h1>Srija</h1>
-            <p class="page-subtitle">
-              B.E. Computer Science &amp; Engineering &bull;
-              srija@example.com &bull; +91 98765 43210 &bull; Bengaluru,
-              India
-            </p>
-          </div>
-          <button
-            type="button"
-            class="btn btn-primary no-print js-print-page"
-            title="Opens the print dialog — choose 'Save as PDF'"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              aria-hidden="true"
-            >
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-            Download Resume (PDF)
-          </button>
-        </div>
-      </section>
+<div class="resume-stack">
 
-      <section class="page-section">
-        <div class="container">
-          <!-- In-page smooth scroll navigation -->
-          <nav class="quick-nav no-print" aria-label="Resume sections">
-            <a href="#objective">Objective</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#certifications">Certifications</a>
-            <a href="#achievements">Achievements</a>
-          </nav>
+<section id="objective" class="card reveal">
+<h2 class="section-heading">Career Objective</h2>
+<p>Motivated Computer Science undergraduate with knowledge of web development, data structures and databases. Seeking an internship to improve my technical skills and develop useful applications.</p>
+</section>
 
-          <div class="resume-stack">
-            <!-- 1. Objective -->
-            <section id="objective" class="card reveal">
-              <h2 class="section-heading">
-                <span class="section-heading-accent" aria-hidden="true"></span>
-                Career Objective
-              </h2>
-              <p>
-                Motivated Computer Science undergraduate with a strong foundation
-                in web development, data structures, and relational databases.
-                Seeking an internship or entry-level software engineering role to
-                contribute to user-focused applications while continuously
-                expanding my technical expertise.
-              </p>
-            </section>
+<section id="education" class="card reveal">
+<h2 class="section-heading">Education</h2>
+<div class="table-wrapper">
+<table class="data-table">
+<tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Score</th></tr>
+<tr><td>B.E. Computer Science</td><td>Sir M Visvesvaraya Institute of Technology</td><td>2023-2027</td><td>8.8 CGPA</td></tr>
+<tr><td>Class XII</td><td>National Public School</td><td>2023</td><td>94.2%</td></tr>
+<tr><td>Class X</td><td>National Public School</td><td>2021</td><td>95%</td></tr>
+</table>
+</div>
+</section>
 
-            <!-- 2. Education -->
-            <section id="education" class="card reveal">
-              <h2 class="section-heading">
-                <span class="section-heading-accent" aria-hidden="true"></span>
-                Education
-              </h2>
-              <div class="table-wrapper">
-                <table class="data-table">
-                  <thead>
-                    <tr>
-                      <th scope="col">Qualification</th>
-                      <th scope="col">Institution</th>
-                      <th scope="col">Year</th>
-                      <th scope="col">Score / CGPA</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>B.E. in Computer Science</strong></td>
-                      <td>Sir M Visvesvaraya Institute of Technology, Bengaluru</td>
-                      <td>2023 &ndash; 2027</td>
-                      <td>8.8 / 10 CGPA</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Higher Secondary (Class XII)</strong></td>
-                      <td>National Public School, Bengaluru</td>
-                      <td>2023</td>
-                      <td>94.2%</td>
-                    </tr>
-                    <tr>
-                      <td><strong>Secondary School (Class X)</strong></td>
-                      <td>National Public School, Bengaluru</td>
-                      <td>2021</td>
-                      <td>95.0%</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </section>
+<section id="skills" class="card reveal">
+<h2 class="section-heading">Technical Skills</h2>
+<div class="skills-grid">
+<div class="skill-item"><div class="skill-header"><span>HTML5</span><span>92%</span></div><div class="skill-track"><div class="skill-fill" data-level="92"></div></div></div>
+<div class="skill-item"><div class="skill-header"><span>CSS3</span><span>88%</span></div><div class="skill-track"><div class="skill-fill" data-level="88"></div></div></div>
+<div class="skill-item"><div class="skill-header"><span>JavaScript & jQuery</span><span>82%</span></div><div class="skill-track"><div class="skill-fill" data-level="82"></div></div></div>
+<div class="skill-item"><div class="skill-header"><span>Python</span><span>85%</span></div><div class="skill-track"><div class="skill-fill" data-level="85"></div></div></div>
+<div class="skill-item"><div class="skill-header"><span>SQL</span><span>76%</span></div><div class="skill-track"><div class="skill-fill" data-level="76"></div></div></div>
+<div class="skill-item"><div class="skill-header"><span>Git & GitHub</span><span>80%</span></div><div class="skill-track"><div class="skill-fill" data-level="80"></div></div></div>
+</div>
+<ul class="soft-skills">
+<li class="tag">Responsive Design</li><li class="tag">Web Accessibility</li>
+<li class="tag">REST APIs</li><li class="tag">Teamwork</li>
+<li class="tag">Technical Writing</li>
+</ul>
+</section>
 
-            <!-- 3. Skills (Animated Progress Bars) -->
-            <section id="skills" class="card reveal">
-              <h2 class="section-heading">
-                <span class="section-heading-accent" aria-hidden="true"></span>
-                Technical Skills
-              </h2>
+<section id="projects" class="card reveal">
+<h2 class="section-heading">Projects</h2>
+<div class="projects-grid">
+<article class="project-card">
+<h3>Personal Portfolio & Bio-data Site</h3>
+<p>Responsive website with dark/light theme, skill bars and form validation.</p>
+<ul class="project-tags"><li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">jQuery</li></ul>
+<a href="https://github.com/yourusername/resume-site">Source Code</a>
+</article>
+<article class="project-card">
+<h3>Campus Task Tracker</h3>
+<p>Study planner to organize assignments and save tasks using localStorage.</p>
+<ul class="project-tags"><li class="tag">JavaScript</li><li class="tag">CSS</li></ul>
+<a href="https://github.com/yourusername/task-tracker">Source Code</a>
+</article>
+<article class="project-card">
+<h3>Library Management System</h3>
+<p>Python and MySQL project for book search, issue and return tracking.</p>
+<ul class="project-tags"><li class="tag">Python</li><li class="tag">MySQL</li></ul>
+<a href="https://github.com/yourusername/library-db">Source Code</a>
+</article>
+<article class="project-card">
+<h3>Weather Dashboard</h3>
+<p>Web app showing weather forecasts using a public API.</p>
+<ul class="project-tags"><li class="tag">HTML</li><li class="tag">Fetch API</li></ul>
+<a href="https://github.com/yourusername/weather-app">Source Code</a>
+</article>
+</div>
+</section>
 
-              <div class="skills-grid">
-                <div class="skill-item">
-                  <div class="skill-header">
-                    <span>HTML5 &amp; Semantic Markup</span>
-                    <span class="skill-percent">92%</span>
-                  </div>
-                  <div
-                    class="skill-track"
-                    role="progressbar"
-                    aria-label="HTML5 proficiency"
-                    aria-valuenow="92"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <div class="skill-fill" data-level="92"></div>
-                  </div>
-                </div>
+<section id="experience" class="card reveal">
+<h2 class="section-heading">Internships & Experience</h2>
+<div class="timeline">
+<article class="timeline-item">
+<h3>Web Development Intern</h3>
+<span class="timeline-date">May 2026 - Jul 2026</span>
+<p class="timeline-org">BrightPixel Digital Solutions, Bengaluru</p>
+<ul class="clean-list">
+<li>Created responsive webpages using HTML, CSS and jQuery.</li>
+<li>Improved accessibility and keyboard navigation.</li>
+<li>Worked with a team using Git and GitHub.</li>
+</ul>
+</article>
+<article class="timeline-item">
+<h3>Student Volunteer - Coding Club</h3>
+<span class="timeline-date">Aug 2025 - Present</span>
+<p class="timeline-org">Sir M Visvesvaraya Institute of Technology</p>
+<ul class="clean-list">
+<li>Conducted HTML and CSS workshops.</li>
+<li>Maintained event registration pages and shared resources.</li>
+</ul>
+</article>
+</div>
+</section>
 
-                <div class="skill-item">
-                  <div class="skill-header">
-                    <span>CSS3, Flexbox &amp; Grid</span>
-                    <span class="skill-percent">88%</span>
-                  </div>
-                  <div
-                    class="skill-track"
-                    role="progressbar"
-                    aria-label="CSS3 proficiency"
-                    aria-valuenow="88"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <div class="skill-fill" data-level="88"></div>
-                  </div>
-                </div>
+<div class="two-col-grid">
+<section id="certifications" class="card reveal">
+<h2 class="section-heading">Certifications</h2>
+<ul class="clean-list">
+<li>Responsive Web Design - freeCodeCamp (2025)</li>
+<li>JavaScript Algorithms - freeCodeCamp (2025)</li>
+<li>SQL & Databases - Coursera (2024)</li>
+<li>Git & GitHub - Microsoft Learn (2024)</li>
+</ul>
+</section>
 
-                <div class="skill-item">
-                  <div class="skill-header">
-                    <span>JavaScript (ES6+) &amp; jQuery</span>
-                    <span class="skill-percent">82%</span>
-                  </div>
-                  <div
-                    class="skill-track"
-                    role="progressbar"
-                    aria-label="JavaScript and jQuery proficiency"
-                    aria-valuenow="82"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <div class="skill-fill" data-level="82"></div>
-                  </div>
-                </div>
+<section id="achievements" class="card reveal">
+<h2 class="section-heading">Achievements</h2>
+<ul class="clean-list">
+<li>Finalist in Inter-College Web Hackathon 2026.</li>
+<li>Academic Excellence Scholarship.</li>
+<li>Solved 250+ coding problems.</li>
+<li>First place in UI Design Challenge 2025.</li>
+</ul>
+</section>
+</div>
 
-                <div class="skill-item">
-                  <div class="skill-header">
-                    <span>Python &amp; Problem Solving</span>
-                    <span class="skill-percent">85%</span>
-                  </div>
-                  <div
-                    class="skill-track"
-                    role="progressbar"
-                    aria-label="Python proficiency"
-                    aria-valuenow="85"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <div class="skill-fill" data-level="85"></div>
-                  </div>
-                </div>
+</div>
+</div>
+</section>
+</main>
 
-                <div class="skill-item">
-                  <div class="skill-header">
-                    <span>SQL &amp; Database Design</span>
-                    <span class="skill-percent">76%</span>
-                  </div>
-                  <div
-                    class="skill-track"
-                    role="progressbar"
-                    aria-label="SQL proficiency"
-                    aria-valuenow="76"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <div class="skill-fill" data-level="76"></div>
-                  </div>
-                </div>
+<footer class="site-footer">
+<div class="container footer-inner">
+<p>&copy; <span id="currentYear">2026</span> Srija. Built with HTML5, CSS3 & jQuery.</p>
+<ul class="footer-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="biodata.html">Bio-data</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</footer>
 
-                <div class="skill-item">
-                  <div class="skill-header">
-                    <span>Git, GitHub &amp; Deployment</span>
-                    <span class="skill-percent">80%</span>
-                  </div>
-                  <div
-                    class="skill-track"
-                    role="progressbar"
-                    aria-label="Git and GitHub proficiency"
-                    aria-valuenow="80"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <div class="skill-fill" data-level="80"></div>
-                  </div>
-                </div>
-              </div>
-
-              <ul class="soft-skills" aria-label="Additional skills">
-                <li class="tag">Responsive Design</li>
-                <li class="tag">Web Accessibility (WCAG)</li>
-                <li class="tag">REST APIs</li>
-                <li class="tag">Team Collaboration</li>
-                <li class="tag">Technical Writing</li>
-              </ul>
-            </section>
-
-            <!-- 4. Projects -->
-            <section id="projects" class="card reveal">
-              <h2 class="section-heading">
-                <span class="section-heading-accent" aria-hidden="true"></span>
-                Projects
-              </h2>
-
-              <div class="projects-grid">
-                <article class="project-card">
-                  <h3>Personal Portfolio &amp; Bio-data Site</h3>
-                  <p>
-                    Responsive multi-page website featuring dark/light theming,
-                    animated skill bars, print-friendly resume layout, and
-                    accessible form validation.
-                  </p>
-                  <ul class="project-tags" aria-label="Technologies used">
-                    <li class="tag">HTML5</li>
-                    <li class="tag">CSS3</li>
-                    <li class="tag">jQuery</li>
-                  </ul>
-                  <div class="project-links no-print">
-                    <a
-                      href="https://github.com/yourusername/resume-site"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Source Code &rarr;
-                    </a>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <h3>Campus Task &amp; Deadline Tracker</h3>
-                  <p>
-                    Browser-based study planner allowing students to organize
-                    assignments by course, filter pending tasks, and persist
-                    data using <code>localStorage</code>.
-                  </p>
-                  <ul class="project-tags" aria-label="Technologies used">
-                    <li class="tag">JavaScript</li>
-                    <li class="tag">CSS Grid</li>
-                    <li class="tag">localStorage</li>
-                  </ul>
-                  <div class="project-links no-print">
-                    <a
-                      href="https://github.com/yourusername/task-tracker"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Source Code &rarr;
-                    </a>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <h3>Library Management System</h3>
-                  <p>
-                    Relational database schema and Python CLI tool for catalog
-                    search, book issue/return tracking, and overdue fine
-                    calculation.
-                  </p>
-                  <ul class="project-tags" aria-label="Technologies used">
-                    <li class="tag">Python</li>
-                    <li class="tag">MySQL</li>
-                    <li class="tag">SQL</li>
-                  </ul>
-                  <div class="project-links no-print">
-                    <a
-                      href="https://github.com/yourusername/library-db"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Source Code &rarr;
-                    </a>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <h3>Weather Dashboard</h3>
-                  <p>
-                    Lightweight web app displaying real-time forecasts, unit
-                    toggles, and responsive weather cards using a public REST
-                    API.
-                  </p>
-                  <ul class="project-tags" aria-label="Technologies used">
-                    <li class="tag">HTML5</li>
-                    <li class="tag">Fetch API</li>
-                    <li class="tag">Flexbox</li>
-                  </ul>
-                  <div class="project-links no-print">
-                    <a
-                      href="https://github.com/yourusername/weather-app"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Source Code &rarr;
-                    </a>
-                  </div>
-                </article>
-              </div>
-            </section>
-
-            <!-- 5. Internships & Experience -->
-            <section id="experience" class="card reveal">
-              <h2 class="section-heading">
-                <span class="section-heading-accent" aria-hidden="true"></span>
-                Internships &amp; Experience
-              </h2>
-
-              <div class="timeline">
-                <article class="timeline-item">
-                  <div class="timeline-header">
-                    <h3>Web Development Intern</h3>
-                    <span class="timeline-date">May 2026 &ndash; Jul 2026</span>
-                  </div>
-                  <p class="timeline-org">
-                    BrightPixel Digital Solutions, Bengaluru
-                  </p>
-                  <ul class="clean-list">
-                    <li>
-                      Built responsive landing pages and reusable UI components
-                      using semantic HTML5, modern CSS, and jQuery.
-                    </li>
-                    <li>
-                      Improved page accessibility scores by adding proper ARIA
-                      labels, keyboard focus states, and alt text.
-                    </li>
-                    <li>
-                      Collaborated with a team of four interns via Git pull
-                      requests and weekly sprint reviews.
-                    </li>
-                  </ul>
-                </article>
-
-                <article class="timeline-item">
-                  <div class="timeline-header">
-                    <h3>Student Volunteer &mdash; Coding Club</h3>
-                    <span class="timeline-date">Aug 2025 &ndash; Present</span>
-                  </div>
-                  <p class="timeline-org">Sir M Visvesvaraya Institute of Technology</p>
-                  <ul class="clean-list">
-                    <li>
-                      Conducted introductory HTML/CSS workshops for first-year
-                      students and mentored hackathon teams.
-                    </li>
-                    <li>
-                      Maintained the club&rsquo;s event registration webpage and
-                      published workshop resources on GitHub.
-                    </li>
-                  </ul>
-                </article>
-              </div>
-            </section>
-
-            <!-- 6 & 7. Certifications and Achievements -->
-            <div class="two-col-grid">
-              <section id="certifications" class="card reveal">
-                <h2 class="section-heading">
-                  <span
-                    class="section-heading-accent"
-                    aria-hidden="true"
-                  ></span>
-                  Certifications
-                </h2>
-                <ul class="clean-list">
-                  <li>
-                    <strong>Responsive Web Design</strong> &mdash;
-                    freeCodeCamp (2025)
-                  </li>
-                  <li>
-                    <strong>JavaScript Algorithms &amp; Data Structures</strong>
-                    &mdash; freeCodeCamp (2025)
-                  </li>
-                  <li>
-                    <strong>Introduction to SQL &amp; Databases</strong> &mdash;
-                    Coursera (2024)
-                  </li>
-                  <li>
-                    <strong>Git &amp; GitHub Essentials</strong> &mdash;
-                    Microsoft Learn (2024)
-                  </li>
-                </ul>
-              </section>
-
-              <section id="achievements" class="card reveal">
-                <h2 class="section-heading">
-                  <span
-                    class="section-heading-accent"
-                    aria-hidden="true"
-                  ></span>
-                  Achievements
-                </h2>
-                <ul class="clean-list">
-                  <li>
-                    <strong>Finalist</strong> among 60+ teams at the Inter-College
-                    Web Hackathon 2026.
-                  </li>
-                  <li>
-                    Awarded <strong>Academic Excellence Scholarship</strong> for
-                    ranking in the top 10% of the department.
-                  </li>
-                  <li>
-                    Solved <strong>250+ problems</strong> across coding
-                    practice platforms (LeetCode &amp; HackerRank).
-                  </li>
-                  <li>
-                    First place in the annual college <strong>UI Design
-                    Challenge</strong> (2025).
-                  </li>
-                </ul>
-              </section>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Shared Footer -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>
-          &copy; <span id="currentYear">2026</span> Srija. Built with
-          HTML5, CSS3 &amp; jQuery.
-        </p>
-        <ul class="footer-links" aria-label="Footer navigation">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="resume.html">Resume</a></li>
-          <li><a href="biodata.html">Bio-data</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-    </footer>
-
-    <script
-      src="https://code.jquery.com/jquery-3.7.1.min.js"
-      defer
-    ></script>
-    <script src="js/script.js" defer></script>
-  </body>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+<script src="js/script.js" defer></script>
+</body>
 </html>
